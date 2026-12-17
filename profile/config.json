@@ -1,0 +1,41 @@
+{
+  "username": "InukaJayasinghe",
+  "name": "INUKA",
+  "role": "UI/UX design & software development",
+  "location": "",
+  "about": [
+    [
+      "Building a profile out of squares",
+      "today"
+    ],
+    [
+      "Exploring user research techniques",
+      "learning"
+    ],
+    [
+      "Designing a money management app",
+      "design"
+    ],
+    [
+      "Studying software quality",
+      "coursework"
+    ]
+  ],
+  "stack": [
+    "Figma",
+    "GitHub",
+    "Git",
+    "HTML5",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js"
+  ],
+  "projects": [],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/InukaJayasinghe",
+    "LinkedIn": "",
+    "Email": ""
+  }
+}
